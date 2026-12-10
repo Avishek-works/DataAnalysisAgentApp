@@ -1,0 +1,17 @@
+# Local PostgreSQL for production-like development:
+#   docker compose up -d
+#   DATABASE_URL=postgresql://investohrapher:investohrapher@localhost:5432/investohrapher
+services:
+  db:
+    image: postgres:17
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: investohrapher
+      POSTGRES_PASSWORD: investohrapher
+      POSTGRES_DB: investohrapher
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+volumes:
+  pgdata:

@@ -44,3 +44,9 @@ next-env.d.ts
 # local runtime data (embedded database, uploaded source files)
 /data/
 /storage/
+
+# editor settings (personal)
+/.vscode/
+
+# generated sample uploads (npm run samples)
+/samples/

@@ -1,0 +1,65 @@
+device desktop-1920: 18 pages, overflow 0, errors 0
+device laptop-1366: 18 pages, overflow 1, errors 0
+device tablet-portrait-820: 18 pages, overflow 1, errors 0
+device tablet-landscape-1180: 18 pages, overflow 1, errors 0
+device phone-390: 18 pages, overflow 3, errors 0
+device phone-small-320: 18 pages, overflow 3, errors 0
+PASS DEV-desktop-1920 desktop-1920: all 18 screens load, no page-level horizontal scroll, no console/network errors  – 18 screens OK
+FAIL DEV-laptop-1366 laptop-1366: all 18 screens load, no page-level horizontal scroll, no console/network errors  – contact-profile overflow 151px (aside.space-y-4,div.rounded-lg.border.border-line,div.flex.items-start.justify
+FAIL DEV-tablet-portrait-820 tablet-portrait-820: all 18 screens load, no page-level horizontal scroll, no console/network errors  – contact-profile overflow 66px ()
+FAIL DEV-tablet-landscape-1180 tablet-landscape-1180: all 18 screens load, no page-level horizontal scroll, no console/network errors  – reports overflow 175px ()
+FAIL DEV-phone-390 phone-390: all 18 screens load, no page-level horizontal scroll, no console/network errors  – overview overflow 58px (); contact-profile overflow 495px (); reports overflow 313px ()
+FAIL DEV-phone-small-320 phone-small-320: all 18 screens load, no page-level horizontal scroll, no console/network errors  – overview overflow 127px (); contact-profile overflow 565px (); reports overflow 383px ()
+FAIL DEV-charts Charts render on every viewport and never exceed the screen width  – phone-390: 5 charts, widest 405px; phone-small-320: 5 charts, widest 405px
+PASS DEV-meta Every screen has a title, lang attribute, viewport meta and one H1
+PASS DEV-text No text smaller than 11px on phone
+WARN A11Y-desktop-1920 Automated accessibility scan (axe-core) – desktop-1920  – serious: color-contrast (104 elements)
+WARN A11Y-phone-390 Automated accessibility scan (axe-core) – phone-390  – serious: color-contrast, scrollable-region-focusable (99 elements)
+FAIL UX-01 Login: wrong password shows a clear error; stays on login  – page.click: Timeout 20000ms exceeded.
+Call log:
+[2m  - waiting for locator('button:has-text(\'Sign in\')')[2
+FAIL UX-02 Login works with keyboard only (Tab, type, Enter) and lands on Overview  – first Tab does not reach email field
+PASS UX-03 Phone: sidebar collapses into a menu; menu opens, navigates and closes
+PASS UX-04 Demo/Live switch shows a clear DEMO banner and back
+PASS UX-05 Overview filters: date range, campaign, clear – KPIs and URL update  – all 6458 → 7d 0
+PASS UX-06 Each chart can switch to an accessible data table
+PASS UX-07 Contacts: live search (name / digits) and friendly no-results message
+PASS UX-08 Table sorting: click header toggles descending/ascending correctly
+PASS UX-09 Pagination: Next/Prev change rows and keep sort/filter
+PASS UX-10 Segmentation: clicking a category card opens its own detailed list
+PASS UX-11 Contact profile: reveal number, record a call, history updates
+PASS UX-12 Calling list: select rows, bulk-assign to a team member
+PASS UX-13 Review queue: resolve an item from the UI; list shrinks
+PASS UX-14 Import wizard (browser): upload → mapping → validate → import → summary
+PASS UX-15 Settings: change threshold, save, value persists after reload
+PASS UX-16 Reports: generate from the UI, view, download PDF
+PASS UX-17 Print view hides navigation chrome (report page)
+PASS UX-18 Network failure on save shows an error message (never silent)
+FAIL UX-19 Unknown record shows a friendly 'not found' page (no crash screen)  – crash screen for bad campaign id
+PASS UX-20 Browser Back keeps filters (history works)
+FAIL UX-21 Session expiry sends user to login; sign-in returns to the app  – page.waitForURL: Timeout 20000ms exceeded.
+=========================== logs ===========================
+waitin
+FAIL UX-22 Double-click on 'Record call' submits only once  – note recorded 2 times
+FAIL UX-23 200% text zoom on phone: no page-level horizontal scroll (Overview, Contacts, Profile)  – /: 257px; /contacts: 204px; /contacts/074ecb48-3791-4d58-a643-6a703fa39154: 1232px
+WARN UX-24 Keyboard: Tab order reaches nav, controls show a visible focus ring  – no 'skip to content' link: keyboard users tab through all 8 nav links on every page
+PASS UX-25 Slow network (Fast-3G + 4× CPU): Overview shows content within 10 s  – KPIs visible after 2.1s
+PASS UX-26 Microsoft Edge smoke test: sign in and load 10 key screens without errors
+perf laptop-1366 overview: cold LCP 880ms TTFB 682ms | warm LCP 1840ms
+perf laptop-1366 campaigns: cold LCP 760ms TTFB 141ms | warm LCP 324ms
+perf laptop-1366 segments: cold LCP 592ms TTFB 96ms | warm LCP 272ms
+perf laptop-1366 high-priority list: cold LCP 288ms TTFB 92ms | warm LCP 364ms
+perf laptop-1366 calling: cold LCP 420ms TTFB 151ms | warm LCP 396ms
+perf laptop-1366 contacts: cold LCP 296ms TTFB 89ms | warm LCP 292ms
+perf laptop-1366 contact profile: cold LCP 260ms TTFB 51ms | warm LCP 280ms
+perf laptop-1366 report: cold LCP 260ms TTFB 41ms | warm LCP 244ms
+perf phone-390* overview: cold LCP 1572ms TTFB 718ms | warm LCP 1220ms
+perf phone-390* campaigns: cold LCP 1028ms TTFB 153ms | warm LCP 680ms
+perf phone-390* segments: cold LCP 1024ms TTFB 153ms | warm LCP 596ms
+perf phone-390* high-priority list: cold LCP 1024ms TTFB 153ms | warm LCP 680ms
+perf phone-390* calling: cold LCP 1176ms TTFB 153ms | warm LCP 1232ms
+perf phone-390* contacts: cold LCP 1056ms TTFB 156ms | warm LCP 984ms
+perf phone-390* contact profile: cold LCP 988ms TTFB 156ms | warm LCP 680ms
+perf phone-390* report: cold LCP 1296ms TTFB 153ms | warm LCP 1148ms
+
+TOTAL 37 {"PASS":22,"FAIL":12,"WARN":3}

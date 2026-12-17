@@ -1,0 +1,16 @@
+perf laptop-1366 overview: cold LCP 6276ms TTFB 5549ms | warm LCP 6032ms
+perf laptop-1366 campaigns: cold LCP 904ms TTFB 596ms | warm LCP 1104ms
+perf laptop-1366 segments: cold LCP 404ms TTFB 138ms | warm LCP 304ms
+perf laptop-1366 high-priority list: cold LCP 528ms TTFB 183ms | warm LCP 308ms
+perf laptop-1366 calling: cold LCP 836ms TTFB 316ms | warm LCP 708ms
+perf laptop-1366 contacts: cold LCP 412ms TTFB 216ms | warm LCP 436ms
+perf laptop-1366 contact profile: cold LCP 264ms TTFB 57ms | warm LCP 272ms
+perf laptop-1366 report: cold LCP 252ms TTFB 44ms | warm LCP 256ms
+perf phone-390* overview: cold LCP 5832ms TTFB 4644ms | warm LCP 5616ms
+perf phone-390* campaigns: cold LCP 1424ms TTFB 499ms | warm LCP 1580ms
+perf phone-390* segments: cold LCP 980ms TTFB 153ms | warm LCP 596ms
+perf phone-390* high-priority list: cold LCP 1280ms TTFB 367ms | warm LCP 624ms
+perf phone-390* calling: cold LCP 1340ms TTFB 356ms | warm LCP 980ms
+perf phone-390* contacts: cold LCP 1168ms TTFB 209ms | warm LCP 636ms
+perf phone-390* contact profile: cold LCP 1048ms TTFB 153ms | warm LCP 640ms
+perf phone-390* report: cold LCP 1244ms TTFB 154ms | warm LCP 1172ms

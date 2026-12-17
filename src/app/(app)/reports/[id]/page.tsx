@@ -62,6 +62,7 @@ function Section({ n, title, subtitle, action, children }: { n: number; title: s
 export default async function ReportPage({ params }: { params: Promise<{ id: string }> }) {
   await requirePageUser();
   const { id } = await params;
+  if (!/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(id)) notFound();
   const dataset = await getDataset();
   const report = await getReport(dataset, id);
   if (!report) notFound();

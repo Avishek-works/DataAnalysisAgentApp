@@ -47,7 +47,7 @@ export default async function ContactsPage({ searchParams }: { searchParams: Pro
           <SearchBox />
           <SelectFilter param="segment" label="Segment" allLabel="All segments" options={SEGMENTS.map((k) => ({ value: k, label: `${SEGMENT_META[k].letter}. ${SEGMENT_META[k].label}` }))} />
           <SelectFilter param="tier" label="Priority" allLabel="Any priority" options={[{ value: "high", label: "High" }, { value: "medium", label: "Medium" }, { value: "low", label: "Low" }, { value: "not_eligible", label: "Not eligible" }]} />
-          <SelectFilter param="campaign" label="Campaign" allLabel="All campaigns" options={opts.campaigns.map((c) => ({ value: c.id, label: c.name }))} className="max-w-56" />
+          <SelectFilter param="campaign" label="Campaign" allLabel="All campaigns" options={opts.campaigns.map((c) => ({ value: c.id, label: c.name }))} className="max-w-[min(14rem,100%)]" />
           <span className="ml-auto text-xs text-muted">{formatNumber(list.total)} contacts</span>
         </div>
         <ContactTable rows={list.rows} total={list.total} page={list.page} pageSize={list.pageSize} path="/contacts" params={params} variant="default" />

@@ -1,0 +1,66 @@
+[
+ {
+  "id": "SCALE-message",
+  "area": "Scale",
+  "title": "Import 40,000-row message report (5.9 MB)",
+  "status": "PASS",
+  "ms": 49367,
+  "note": "upload+preview 1.9s, import+recalc 43.5s (921 rows/s)"
+ },
+ {
+  "id": "SCALE-delivery",
+  "area": "Scale",
+  "title": "Import 40,000-row delivery report (3.1 MB)",
+  "status": "PASS",
+  "ms": 42631,
+  "note": "upload+preview 3.1s, import+recalc 35.5s (1128 rows/s)"
+ },
+ {
+  "id": "SCALE-recompute",
+  "area": "Scale",
+  "title": "Full recalculation of segments/scores after the big import",
+  "status": "PASS",
+  "ms": 14416,
+  "note": "14.4s for 26,827 contacts"
+ },
+ {
+  "id": "SCALE-pages",
+  "area": "Scale",
+  "title": "Screen response time with the large data set (single user, median of 5)",
+  "status": "WARN",
+  "ms": 40373,
+  "note": ">3 s: / 5185ms"
+ },
+ {
+  "id": "SCALE-export",
+  "area": "Scale",
+  "title": "Export the full contact list (CSV and Excel)",
+  "status": "WARN",
+  "ms": 77837,
+  "note": "CSV 36.2 s (11 MB), Excel 41.7 s (1.8 MB) for 26,827 contacts – works, but slow enough that a browser user will wonder if it hung. [verdict re-evaluated from the raw measurements with the stricter rule: ≥5 req/s and slowest 1% ≤ 5 s at 10 users]"
+ },
+ {
+  "id": "SCALE-load",
+  "area": "Scale",
+  "title": "10 concurrent users on Overview and Contacts with the large data set",
+  "status": "FAIL",
+  "ms": 20262,
+  "note": "With 26,827 contacts the Overview takes ≈5 s per request, so 10 users completed 0 requests in 10 s (Contacts also starved by the queue). [verdict re-evaluated from the raw measurements with the stricter rule: ≥5 req/s and slowest 1% ≤ 5 s at 10 users]"
+ },
+ {
+  "id": "SCALE-report",
+  "area": "Scale",
+  "title": "Weekly report + PDF generation with the large data set",
+  "status": "WARN",
+  "ms": 34595,
+  "note": "Report generation 34.5 s (PDF render only 0.1 s) with 26,827 contacts. [verdict re-evaluated from the raw measurements with the stricter rule: ≥5 req/s and slowest 1% ≤ 5 s at 10 users]"
+ },
+ {
+  "id": "SCALE-memory",
+  "area": "Scale",
+  "title": "Server memory after the large import and load",
+  "status": "PASS",
+  "ms": 0,
+  "note": "729 MB before → 784 MB after"
+ }
+]

@@ -1,0 +1,682 @@
+[
+ {
+  "id": "AUTH-01",
+  "area": "Auth",
+  "title": "Signed-out visitor is redirected to /login",
+  "status": "PASS",
+  "ms": 251,
+  "note": ""
+ },
+ {
+  "id": "AUTH-02",
+  "area": "Auth",
+  "title": "Every API route rejects anonymous callers (401)",
+  "status": "PASS",
+  "ms": 2072,
+  "note": "12 endpoints checked"
+ },
+ {
+  "id": "AUTH-03",
+  "area": "Auth",
+  "title": "First-run setup rejects weak passwords",
+  "status": "PASS",
+  "ms": 18,
+  "note": ""
+ },
+ {
+  "id": "AUTH-04",
+  "area": "Auth",
+  "title": "First-run setup creates administrator and signs in",
+  "status": "PASS",
+  "ms": 593,
+  "note": ""
+ },
+ {
+  "id": "AUTH-05",
+  "area": "Auth",
+  "title": "Setup page is disabled after first admin (409)",
+  "status": "PASS",
+  "ms": 549,
+  "note": ""
+ },
+ {
+  "id": "AUTH-06",
+  "area": "Auth",
+  "title": "Session cookie is HttpOnly, SameSite=Lax, Secure",
+  "status": "PASS",
+  "ms": 0,
+  "note": ""
+ },
+ {
+  "id": "AUTH-07",
+  "area": "Auth",
+  "title": "Wrong password and unknown user give the same generic message",
+  "status": "PASS",
+  "ms": 1495,
+  "note": ""
+ },
+ {
+  "id": "AUTH-08",
+  "area": "Auth",
+  "title": "Brute force is throttled (429 after repeated failures)",
+  "status": "PASS",
+  "ms": 2575,
+  "note": ""
+ },
+ {
+  "id": "AUTH-09",
+  "area": "Auth",
+  "title": "Lock-out cannot be bypassed by spoofing X-Forwarded-For",
+  "status": "PASS",
+  "ms": 2609,
+  "note": ""
+ },
+ {
+  "id": "AUTH-10",
+  "area": "Auth",
+  "title": "Cross-origin / cross-site state changes are blocked (403)",
+  "status": "PASS",
+  "ms": 20,
+  "note": ""
+ },
+ {
+  "id": "AUTH-11",
+  "area": "Auth",
+  "title": "Security headers present, no X-Powered-By",
+  "status": "PASS",
+  "ms": 36,
+  "note": ""
+ },
+ {
+  "id": "AUTH-12",
+  "area": "Auth",
+  "title": "Logout invalidates the session server-side",
+  "status": "PASS",
+  "ms": 611,
+  "note": ""
+ },
+ {
+  "id": "RBAC-00",
+  "area": "Access",
+  "title": "Admin creates analyst and calling-team users",
+  "status": "PASS",
+  "ms": 3153,
+  "note": ""
+ },
+ {
+  "id": "RBAC-01",
+  "area": "Access",
+  "title": "Calling-team role: can export calling list, cannot import/export data/settings/users/delete",
+  "status": "PASS",
+  "ms": 102,
+  "note": "11 permission checks"
+ },
+ {
+  "id": "RBAC-02",
+  "area": "Access",
+  "title": "Analyst role: can import/export/report, cannot change settings, users, delete",
+  "status": "PASS",
+  "ms": 72,
+  "note": "8 permission checks"
+ },
+ {
+  "id": "RBAC-03",
+  "area": "Access",
+  "title": "Pages respect roles (caller cannot open Data Imports > new)",
+  "status": "PASS",
+  "ms": 66,
+  "note": ""
+ },
+ {
+  "id": "RBAC-04",
+  "area": "Access",
+  "title": "Admin password reset revokes that user's sessions",
+  "status": "PASS",
+  "ms": 1894,
+  "note": ""
+ },
+ {
+  "id": "RBAC-05",
+  "area": "Access",
+  "title": "Last active administrator cannot be demoted or disabled",
+  "status": "WARN",
+  "ms": 99,
+  "note": "admin id is truncated in the audit UI, so the last-admin guard could not be driven from outside; verified by code review only"
+ },
+ {
+  "id": "DATA-00",
+  "area": "Data",
+  "title": "Fresh live dataset shows a clear empty state (no fake data)",
+  "status": "PASS",
+  "ms": 152,
+  "note": ""
+ },
+ {
+  "id": "IMP-01",
+  "area": "Import",
+  "title": "Report type auto-detected (confident) for all 4 sample files",
+  "status": "PASS",
+  "ms": 1866,
+  "note": ""
+ },
+ {
+  "id": "IMP-02",
+  "area": "Import",
+  "title": "Header row found below title rows (row 4 in broker files)",
+  "status": "PASS",
+  "ms": 0,
+  "note": ""
+ },
+ {
+  "id": "IMP-03",
+  "area": "Import",
+  "title": "Column mapping proposed for required fields (phone present in all)",
+  "status": "PASS",
+  "ms": 0,
+  "note": "sending maps 9 fields"
+ },
+ {
+  "id": "IMP-04",
+  "area": "Import",
+  "title": "Sending report imports; every row accounted for (nothing silently dropped)",
+  "status": "PASS",
+  "ms": 5103,
+  "note": "6446 rows: 6311 imported, 135 flagged for review, 0 invalid in 5.1s"
+ },
+ {
+  "id": "IMP-05",
+  "area": "Import",
+  "title": "Delivery report matches messages by Message ID (no new messages created)",
+  "status": "PASS",
+  "ms": 3054,
+  "note": "6444/6444 matched in 3.1s"
+ },
+ {
+  "id": "IMP-06",
+  "area": "Import",
+  "title": "Cumulative weekly broker reports: only new/changed rows counted",
+  "status": "PASS",
+  "ms": 3803,
+  "note": "285 unique registrations across two overlapping reports"
+ },
+ {
+  "id": "IMP-07",
+  "area": "Import",
+  "title": "Re-uploading the same file warns and adds nothing (no double count)",
+  "status": "PASS",
+  "ms": 4911,
+  "note": "messages stayed at 6446"
+ },
+ {
+  "id": "IMP-08",
+  "area": "Import",
+  "title": "Invalid uploads rejected with clear status (html-as-csv, txt, empty, fake xlsx, legacy xls, >25MB)",
+  "status": "PASS",
+  "ms": 161,
+  "note": ""
+ },
+ {
+  "id": "IMP-09",
+  "area": "Import",
+  "title": "Hostile file name is sanitised (path traversal)",
+  "status": "PASS",
+  "ms": 47,
+  "note": ""
+ },
+ {
+  "id": "IMP-10",
+  "area": "Import",
+  "title": "Messy CSV: unusual headers auto-mapped, type detected",
+  "status": "PASS",
+  "ms": 39,
+  "note": ""
+ },
+ {
+  "id": "IMP-11",
+  "area": "Import",
+  "title": "Messy CSV: dry-run preview counts match what the import then does",
+  "status": "PASS",
+  "ms": 0,
+  "note": ""
+ },
+ {
+  "id": "IMP-12",
+  "area": "Import",
+  "title": "Messy CSV: import outcome (1 missing-phone invalid, 1 duplicate, bad numbers flagged for review)",
+  "status": "PASS",
+  "ms": 1081,
+  "note": "imported 11, review 2, invalid 1, duplicate 1"
+ },
+ {
+  "id": "IMP-13",
+  "area": "Import",
+  "title": "Error report downloads (CSV + Excel) and lists rejected/duplicate rows",
+  "status": "WARN",
+  "ms": 92,
+  "note": "row with unreadable date ('yesterday') was imported but is NOT listed in the issue report (imported-with-warning rows are hidden)"
+ },
+ {
+  "id": "IMP-14",
+  "area": "Import",
+  "title": "Required field must be mapped before import (400); wrong mapping flagged in preview",
+  "status": "PASS",
+  "ms": 55,
+  "note": ""
+ },
+ {
+  "id": "IMP-15",
+  "area": "Import",
+  "title": "Import status endpoint: unknown id returns 404",
+  "status": "PASS",
+  "ms": 8,
+  "note": ""
+ },
+ {
+  "id": "IMP-16",
+  "area": "Import",
+  "title": "Deleting a delivery report that updated earlier messages is refused (409)",
+  "status": "PASS",
+  "ms": 15,
+  "note": ""
+ },
+ {
+  "id": "IMP-17",
+  "area": "Import",
+  "title": "Deleting an independent import removes its records and orphan contacts",
+  "status": "PASS",
+  "ms": 2333,
+  "note": ""
+ },
+ {
+  "id": "IMP-18",
+  "area": "Import",
+  "title": "Import blocked in demo mode (409)",
+  "status": "PASS",
+  "ms": 501,
+  "note": ""
+ },
+ {
+  "id": "DEMO-01",
+  "area": "Demo",
+  "title": "Admin generates labelled demo dataset (separate from live)",
+  "status": "PASS",
+  "ms": 8110,
+  "note": "2839 demo contacts in 8.1s"
+ },
+ {
+  "id": "DEMO-02",
+  "area": "Demo",
+  "title": "Live and demo data never mix (counts differ; live contact list has no demo contact)",
+  "status": "PASS",
+  "ms": 1363,
+  "note": ""
+ },
+ {
+  "id": "SEG-01",
+  "area": "Segments",
+  "title": "Contacts export: every mobile appears once (deduplicated master list)",
+  "status": "PASS",
+  "ms": 667,
+  "note": "2825 unique contacts"
+ },
+ {
+  "id": "SEG-02",
+  "area": "Segments",
+  "title": "Segment counts: each contact in exactly one of the 7 segments; page totals equal export",
+  "status": "PASS",
+  "ms": 43,
+  "note": "Opted=51 Engaged=421 Converted=181 High-priority=1189 Potential=678 Delivery=282 Unmatched=23"
+ },
+ {
+  "id": "SEG-03",
+  "area": "Segments",
+  "title": "Converted/opted-out/failed/needs-review contacts are never calling-eligible",
+  "status": "PASS",
+  "ms": 1,
+  "note": ""
+ },
+ {
+  "id": "SEG-04",
+  "area": "Segments",
+  "title": "A converted contact is never in a follow-up segment (Registered=yes ⇔ Converted)",
+  "status": "PASS",
+  "ms": 0,
+  "note": ""
+ },
+ {
+  "id": "SEG-05",
+  "area": "Segments",
+  "title": "Failed deliveries never count as delivered (failure segment has 0 delivered)",
+  "status": "PASS",
+  "ms": 1,
+  "note": ""
+ },
+ {
+  "id": "SEG-06",
+  "area": "Segments",
+  "title": "High-priority = ≥2 delivered; Potential < 2 delivered (default threshold)",
+  "status": "PASS",
+  "ms": 0,
+  "note": ""
+ },
+ {
+  "id": "SEG-07",
+  "area": "Segments",
+  "title": "Message and delivered totals reconcile with the dashboard KPIs",
+  "status": "PASS",
+  "ms": 658,
+  "note": "6459 messages, 5641 delivered"
+ },
+ {
+  "id": "SEG-08",
+  "area": "Segments",
+  "title": "Calling export excludes opted-out, converted, invalid contacts; priorities only High/Medium/Low",
+  "status": "PASS",
+  "ms": 625,
+  "note": "2288 eligible contacts, sorted by score"
+ },
+ {
+  "id": "SEG-09",
+  "area": "Segments",
+  "title": "Messy import: STOP reply → opted out; bad numbers flagged; foreign number kept foreign",
+  "status": "PASS",
+  "ms": 25,
+  "note": ""
+ },
+ {
+  "id": "ATT-01",
+  "area": "Attribution",
+  "title": "Converted export shows confirmed / probable / ambiguous / unattributed; ambiguous never forced to one campaign",
+  "status": "PASS",
+  "ms": 62,
+  "note": "{\"confirmed\":131,\"probable\":46,\"ambiguous\":4}"
+ },
+ {
+  "id": "ATT-02",
+  "area": "Attribution",
+  "title": "Registration date kept separate from import date (profile shows both)",
+  "status": "PASS",
+  "ms": 149,
+  "note": ""
+ },
+ {
+  "id": "CALL-01",
+  "area": "Calling",
+  "title": "Opt-out removes contact from calling list instantly and shows 'Do not contact'",
+  "status": "PASS",
+  "ms": 2306,
+  "note": ""
+ },
+ {
+  "id": "CALL-02",
+  "area": "Calling",
+  "title": "Reversing an opt-out requires analyst/admin with reason (caller refused)",
+  "status": "PASS",
+  "ms": 954,
+  "note": ""
+ },
+ {
+  "id": "CALL-03",
+  "area": "Calling",
+  "title": "Calling-team user can log a call; outcome appears in history and changes priority",
+  "status": "PASS",
+  "ms": 1184,
+  "note": "score 55 → 70"
+ },
+ {
+  "id": "CALL-04",
+  "area": "Calling",
+  "title": "Outcome rules: not-interested / number-unavailable / already-registered → not eligible",
+  "status": "PASS",
+  "ms": 3255,
+  "note": ""
+ },
+ {
+  "id": "CALL-05",
+  "area": "Calling",
+  "title": "'Do not contact' call outcome opts the contact out automatically",
+  "status": "PASS",
+  "ms": 972,
+  "note": ""
+ },
+ {
+  "id": "CALL-06",
+  "area": "Calling",
+  "title": "Repeated 'unable to reach' lowers then removes from calling list (max attempts)",
+  "status": "PASS",
+  "ms": 3761,
+  "note": ""
+ },
+ {
+  "id": "CALL-07",
+  "area": "Calling",
+  "title": "Mark converted (verified) moves contact to Converted and out of calling list; undo works",
+  "status": "PASS",
+  "ms": 2048,
+  "note": ""
+ },
+ {
+  "id": "CALL-08",
+  "area": "Calling",
+  "title": "Assignment: bulk assign (analyst), caller can only assign to self",
+  "status": "PASS",
+  "ms": 174,
+  "note": ""
+ },
+ {
+  "id": "CALL-09",
+  "area": "Calling",
+  "title": "Scheduled follow-up date can be set and cleared",
+  "status": "PASS",
+  "ms": 1988,
+  "note": ""
+ },
+ {
+  "id": "CALL-10",
+  "area": "Calling",
+  "title": "Notes can be added; empty / oversized notes rejected",
+  "status": "PASS",
+  "ms": 139,
+  "note": ""
+ },
+ {
+  "id": "CALL-11",
+  "area": "Calling",
+  "title": "Contact profile explains the segment from real records",
+  "status": "PASS",
+  "ms": 73,
+  "note": ""
+ },
+ {
+  "id": "CALL-12",
+  "area": "Calling",
+  "title": "Phone numbers masked in lists; reveal is audit-logged",
+  "status": "PASS",
+  "ms": 136,
+  "note": ""
+ },
+ {
+  "id": "REV-01",
+  "area": "Review",
+  "title": "Unlinked registrations appear in the review queue with open items",
+  "status": "PASS",
+  "ms": 38,
+  "note": "25 open items on page 1: low_confidence_match, unmatched_registration"
+ },
+ {
+  "id": "REV-02",
+  "area": "Review",
+  "title": "Review item can be resolved ('not a WhatsApp contact') and reopened; analyst only",
+  "status": "PASS",
+  "ms": 2015,
+  "note": ""
+ },
+ {
+  "id": "REV-03",
+  "area": "Review",
+  "title": "Name-only match is queued, never auto-merged (candidates listed for a human)",
+  "status": "PASS",
+  "ms": 68,
+  "note": ""
+ },
+ {
+  "id": "SET-01",
+  "area": "Settings",
+  "title": "Settings validate input (medium ≥ high rejected; out-of-range rejected; analyst forbidden)",
+  "status": "PASS",
+  "ms": 22,
+  "note": ""
+ },
+ {
+  "id": "SET-02",
+  "area": "Settings",
+  "title": "Raising the high-priority threshold re-segments contacts automatically (2→3→2)",
+  "status": "PASS",
+  "ms": 5075,
+  "note": "HP 1189→601, Potential 677→1265; recalculation 4657ms (incl. demo)"
+ },
+ {
+  "id": "SET-03",
+  "area": "Settings",
+  "title": "'Mask phones in exports' setting masks contact export but not calling list",
+  "status": "PASS",
+  "ms": 5769,
+  "note": ""
+ },
+ {
+  "id": "EXP-01",
+  "area": "Export",
+  "title": "CSV opens cleanly in Excel (UTF-8 BOM) with expected columns",
+  "status": "PASS",
+  "ms": 1081,
+  "note": ""
+ },
+ {
+  "id": "EXP-02",
+  "area": "Export",
+  "title": "Formula-injection names (=, +, @) are neutralised; phone numbers untouched",
+  "status": "PASS",
+  "ms": 970,
+  "note": ""
+ },
+ {
+  "id": "EXP-03",
+  "area": "Export",
+  "title": "Excel export opens and matches the CSV row count",
+  "status": "PASS",
+  "ms": 3001,
+  "note": ""
+ },
+ {
+  "id": "EXP-04",
+  "area": "Export",
+  "title": "Campaign analysis export works; exports are audit-logged",
+  "status": "PASS",
+  "ms": 126,
+  "note": ""
+ },
+ {
+  "id": "REP-01",
+  "area": "Report",
+  "title": "Weekly report generates with all required sections",
+  "status": "PASS",
+  "ms": 496,
+  "note": "generated in 495ms"
+ },
+ {
+  "id": "REP-02",
+  "area": "Report",
+  "title": "Report numbers match the dashboard for the same date range",
+  "status": "PASS",
+  "ms": 790,
+  "note": ""
+ },
+ {
+  "id": "REP-03",
+  "area": "Report",
+  "title": "PDF download is a valid, multi-section PDF",
+  "status": "PASS",
+  "ms": 172,
+  "note": "4 pages, 14 KB, 172ms"
+ },
+ {
+  "id": "REP-04",
+  "area": "Report",
+  "title": "Excel download has metrics, campaigns, segments, calling, narrative sheets",
+  "status": "PASS",
+  "ms": 48,
+  "note": ""
+ },
+ {
+  "id": "REP-05",
+  "area": "Report",
+  "title": "AI narrative requested but not configured → falls back to rule-based text, says so",
+  "status": "PASS",
+  "ms": 609,
+  "note": ""
+ },
+ {
+  "id": "REP-06",
+  "area": "Report",
+  "title": "Report can be filtered by campaign / influencer / broker",
+  "status": "PASS",
+  "ms": 360,
+  "note": ""
+ },
+ {
+  "id": "REP-07",
+  "area": "Report",
+  "title": "Bad periods rejected (400); deleted report returns 404",
+  "status": "PASS",
+  "ms": 265,
+  "note": ""
+ },
+ {
+  "id": "SEC-01",
+  "area": "Security",
+  "title": "XSS: script/HTML in imported names is escaped everywhere",
+  "status": "PASS",
+  "ms": 95,
+  "note": ""
+ },
+ {
+  "id": "SEC-02",
+  "area": "Security",
+  "title": "SQL-injection style input in search/sort/direction/page is harmless",
+  "status": "PASS",
+  "ms": 689,
+  "note": ""
+ },
+ {
+  "id": "SEC-03",
+  "area": "Security",
+  "title": "Malformed IDs in filters do not crash pages (campaign=not-a-uuid)",
+  "status": "PASS",
+  "ms": 314,
+  "note": ""
+ },
+ {
+  "id": "SEC-04",
+  "area": "Security",
+  "title": "Error responses never leak stack traces / SQL / file paths",
+  "status": "PASS",
+  "ms": 37,
+  "note": ""
+ },
+ {
+  "id": "SEC-06",
+  "area": "Security",
+  "title": "Malformed IDs in API paths give 4xx, not 500",
+  "status": "PASS",
+  "ms": 82,
+  "note": ""
+ },
+ {
+  "id": "SEC-05",
+  "area": "Security",
+  "title": "Right-to-erasure removes contact, history and source-row copies",
+  "status": "PASS",
+  "ms": 1329,
+  "note": ""
+ }
+]

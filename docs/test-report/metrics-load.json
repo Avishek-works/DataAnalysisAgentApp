@@ -1,0 +1,266 @@
+{
+ "mode": "load",
+ "rows": 40000,
+ "procBefore": {
+  "rssMB": 634,
+  "cpuSec": 174
+ },
+ "single": [
+  {
+   "url": "/",
+   "median": 601,
+   "max": 827,
+   "min": 546,
+   "kb": 79
+  },
+  {
+   "url": "/contacts",
+   "median": 83,
+   "max": 85,
+   "min": 72,
+   "kb": 123
+  },
+  {
+   "url": "/campaigns",
+   "median": 76,
+   "max": 91,
+   "min": 69,
+   "kb": 85
+  },
+  {
+   "url": "/segments",
+   "median": 41,
+   "max": 42,
+   "min": 38,
+   "kb": 40
+  },
+  {
+   "url": "/calling",
+   "median": 114,
+   "max": 134,
+   "min": 108,
+   "kb": 144
+  },
+  {
+   "url": "/segments/high_priority",
+   "median": 52,
+   "max": 61,
+   "min": 50,
+   "kb": 109
+  },
+  {
+   "url": "/contacts/0b8557f2-caf8-43a8-893d-ab9d2ed1f7f3",
+   "median": 32,
+   "max": 38,
+   "min": 31,
+   "kb": 80
+  }
+ ],
+ "pages": [
+  {
+   "url": "/",
+   "connections": 10,
+   "duration": 8,
+   "rps": 1,
+   "p50": 5482,
+   "p97": 5486,
+   "p99": 5486,
+   "max": 5486,
+   "ok2xx": 10,
+   "non2xx": 0,
+   "errors": 0,
+   "timeouts": 0,
+   "mbps": 0.1
+  },
+  {
+   "url": "/contacts",
+   "connections": 10,
+   "duration": 8,
+   "rps": 11,
+   "p50": 642,
+   "p97": 2722,
+   "p99": 2723,
+   "max": 2723,
+   "ok2xx": 86,
+   "non2xx": 0,
+   "errors": 0,
+   "timeouts": 0,
+   "mbps": 1.3
+  },
+  {
+   "url": "/campaigns",
+   "connections": 10,
+   "duration": 8,
+   "rps": 14,
+   "p50": 683,
+   "p97": 765,
+   "p99": 765,
+   "max": 1201,
+   "ok2xx": 109,
+   "non2xx": 0,
+   "errors": 0,
+   "timeouts": 0,
+   "mbps": 1.14
+  },
+  {
+   "url": "/segments",
+   "connections": 10,
+   "duration": 8,
+   "rps": 26,
+   "p50": 368,
+   "p97": 460,
+   "p99": 537,
+   "max": 640,
+   "ok2xx": 210,
+   "non2xx": 0,
+   "errors": 0,
+   "timeouts": 0,
+   "mbps": 1.06
+  },
+  {
+   "url": "/calling",
+   "connections": 10,
+   "duration": 8,
+   "rps": 11,
+   "p50": 864,
+   "p97": 906,
+   "p99": 1565,
+   "max": 1565,
+   "ok2xx": 89,
+   "non2xx": 0,
+   "errors": 0,
+   "timeouts": 0,
+   "mbps": 1.57
+  },
+  {
+   "url": "/segments/high_priority",
+   "connections": 10,
+   "duration": 8,
+   "rps": 19,
+   "p50": 481,
+   "p97": 960,
+   "p99": 963,
+   "max": 964,
+   "ok2xx": 150,
+   "non2xx": 0,
+   "errors": 0,
+   "timeouts": 0,
+   "mbps": 2.01
+  },
+  {
+   "url": "/contacts/0b8557f2-caf8-43a8-893d-ab9d2ed1f7f3",
+   "connections": 10,
+   "duration": 8,
+   "rps": 31,
+   "p50": 304,
+   "p97": 469,
+   "p99": 472,
+   "max": 612,
+   "ok2xx": 249,
+   "non2xx": 0,
+   "errors": 0,
+   "timeouts": 0,
+   "mbps": 2.44
+  }
+ ],
+ "ramp": [
+  {
+   "url": "/",
+   "connections": 1,
+   "duration": 8,
+   "rps": 2,
+   "p50": 584,
+   "p97": 855,
+   "p99": 855,
+   "max": 855,
+   "ok2xx": 13,
+   "non2xx": 0,
+   "errors": 0,
+   "timeouts": 0,
+   "mbps": 0.13
+  },
+  {
+   "url": "/",
+   "connections": 5,
+   "duration": 8,
+   "rps": 1,
+   "p50": 2668,
+   "p97": 2942,
+   "p99": 2942,
+   "max": 2942,
+   "ok2xx": 10,
+   "non2xx": 0,
+   "errors": 0,
+   "timeouts": 0,
+   "mbps": 0.1
+  },
+  {
+   "url": "/",
+   "connections": 10,
+   "duration": 8,
+   "rps": 1,
+   "p50": 6698,
+   "p97": 6701,
+   "p99": 6701,
+   "max": 6701,
+   "ok2xx": 10,
+   "non2xx": 0,
+   "errors": 0,
+   "timeouts": 0,
+   "mbps": 0.1
+  },
+  {
+   "url": "/",
+   "connections": 25,
+   "duration": 8,
+   "rps": 0,
+   "p50": 0,
+   "p97": 0,
+   "p99": 0,
+   "max": 0,
+   "ok2xx": 0,
+   "non2xx": 0,
+   "errors": 0,
+   "timeouts": 0,
+   "mbps": 0
+  },
+  {
+   "url": "/",
+   "connections": 50,
+   "duration": 8,
+   "rps": 0,
+   "p50": 0,
+   "p97": 0,
+   "p99": 0,
+   "max": 0,
+   "ok2xx": 0,
+   "non2xx": 0,
+   "errors": 0,
+   "timeouts": 0,
+   "mbps": 0
+  }
+ ],
+ "mixed": {
+  "reads": {
+   "url": "/contacts",
+   "connections": 20,
+   "duration": 10,
+   "rps": 0,
+   "p50": 0,
+   "p97": 0,
+   "p99": 0,
+   "max": 0,
+   "ok2xx": 0,
+   "non2xx": 0,
+   "errors": 0,
+   "timeouts": 0,
+   "mbps": 0
+  },
+  "writesOk": 1,
+  "writesFail": 0
+ },
+ "procAfter": {
+  "rssMB": 728,
+  "cpuSec": 309
+ }
+}

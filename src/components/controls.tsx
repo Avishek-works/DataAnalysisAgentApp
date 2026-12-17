@@ -40,9 +40,9 @@ export function SearchBox({ placeholder = "Search name or mobile…", param = "q
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [v]);
   return (
-    <div className="relative">
+    <div className="relative max-w-full">
       <Search size={14} className="pointer-events-none absolute left-2.5 top-1/2 -translate-y-1/2 text-subtle" />
-      <input value={v} onChange={(e) => setV(e.target.value)} placeholder={placeholder} aria-label={placeholder} className={cn(inputClass, "w-64 pl-8")} />
+      <input value={v} onChange={(e) => setV(e.target.value)} placeholder={placeholder} aria-label={placeholder} className={cn(inputClass, "w-64 max-w-full pl-8")} />
       {pending ? <Loader2 size={14} className="absolute right-2.5 top-1/2 -translate-y-1/2 animate-spin text-subtle" /> : null}
     </div>
   );
@@ -67,7 +67,7 @@ export function SelectFilter({
       aria-label={label}
       value={params.get(param) ?? ""}
       onChange={(e) => set({ [param]: e.target.value || null })}
-      className={cn(inputClass, "pr-8", className)}
+      className={cn(inputClass, "max-w-full pr-8", className)}
     >
       <option value="">{allLabel}</option>
       {options.map((o) => (
@@ -105,7 +105,7 @@ export function FilterBar({
   const anyFilter = ["range", "from", "to", "campaign", "influencer", "broker", "segment"].some((k) => params.get(k));
   return (
     <div className="no-print mb-6 flex flex-wrap items-center gap-2 rounded-lg border border-line bg-surface p-2.5">
-      <div className="flex items-center rounded-md border border-line-strong p-0.5" role="group" aria-label="Date range">
+      <div className="flex flex-wrap items-center rounded-md border border-line-strong p-0.5" role="group" aria-label="Date range">
         {RANGES.map((r) => (
           <button
             key={r.value}
@@ -120,7 +120,7 @@ export function FilterBar({
       <input
         type="date"
         aria-label="From date"
-        className={cn(inputClass, "h-8 w-36 text-xs", custom && "border-ink")}
+        className={cn(inputClass, "h-8 w-36 max-w-full text-xs", custom && "border-ink")}
         value={params.get("from") ?? ""}
         onChange={(e) => set({ from: e.target.value || null, range: null })}
       />
@@ -128,14 +128,14 @@ export function FilterBar({
       <input
         type="date"
         aria-label="To date"
-        className={cn(inputClass, "h-8 w-36 text-xs", custom && "border-ink")}
+        className={cn(inputClass, "h-8 w-36 max-w-full text-xs", custom && "border-ink")}
         value={params.get("to") ?? ""}
         onChange={(e) => set({ to: e.target.value || null, range: null })}
       />
-      <SelectFilter param="campaign" label="Campaign" allLabel="All campaigns" options={campaigns.map((c) => ({ value: c.id, label: c.name }))} className="h-8 max-w-52 text-xs" />
-      <SelectFilter param="influencer" label="Influencer" allLabel="All influencers" options={influencers.map((i) => ({ value: i, label: i }))} className="h-8 max-w-48 text-xs" />
-      <SelectFilter param="broker" label="Broker" allLabel="All brokers" options={brokers.map((b) => ({ value: b, label: b }))} className="h-8 max-w-40 text-xs" />
-      {showSegment && segments ? <SelectFilter param="segment" label="Contact status" allLabel="All contact statuses" options={segments} className="h-8 max-w-48 text-xs" /> : null}
+      <SelectFilter param="campaign" label="Campaign" allLabel="All campaigns" options={campaigns.map((c) => ({ value: c.id, label: c.name }))} className="h-8 max-w-[min(13rem,100%)] text-xs" />
+      <SelectFilter param="influencer" label="Influencer" allLabel="All influencers" options={influencers.map((i) => ({ value: i, label: i }))} className="h-8 max-w-[min(12rem,100%)] text-xs" />
+      <SelectFilter param="broker" label="Broker" allLabel="All brokers" options={brokers.map((b) => ({ value: b, label: b }))} className="h-8 max-w-[min(10rem,100%)] text-xs" />
+      {showSegment && segments ? <SelectFilter param="segment" label="Contact status" allLabel="All contact statuses" options={segments} className="h-8 max-w-[min(12rem,100%)] text-xs" /> : null}
       {anyFilter ? (
         <button
           className="ml-1 text-xs font-medium text-accent hover:underline"

@@ -54,7 +54,7 @@ export function Pagination({ path, params, page, pageSize, total }: { path: stri
   const link = "inline-flex h-8 items-center gap-1 rounded-md border border-line-strong bg-surface px-2.5 text-xs font-medium hover:bg-bg";
   const off = "pointer-events-none opacity-40";
   return (
-    <div className="flex items-center justify-between gap-3 px-4 py-3 text-xs text-muted">
+    <div className="flex flex-wrap items-center justify-between gap-3 px-4 py-3 text-xs text-muted">
       <span>
         Showing <span className="tabular text-ink">{formatNumber(from)}</span>–<span className="tabular text-ink">{formatNumber(to)}</span> of{" "}
         <span className="tabular text-ink">{formatNumber(total)}</span>

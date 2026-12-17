@@ -262,7 +262,7 @@ export function RankedBars({
     >
       <ul className="space-y-1.5 px-2 pt-1">
         {rows.map((r) => (
-          <li key={r.label} className="group grid grid-cols-[minmax(110px,38%)_1fr_auto] items-center gap-3 text-xs" title={`${r.label}: ${fmt(r.value)}${r.note ? ` (${r.note})` : ""}`}>
+          <li key={r.label} className="group grid grid-cols-[minmax(0,38%)_minmax(0,1fr)_auto] items-center gap-3 text-xs" title={`${r.label}: ${fmt(r.value)}${r.note ? ` (${r.note})` : ""}`}>
             <span className={cn("truncate", r.muted ? "text-muted" : "text-ink")}>{r.label}</span>
             <span className="h-4 rounded-sm bg-bg">
               <span
@@ -270,7 +270,7 @@ export function RankedBars({
                 style={{ width: `${Math.max(1.5, (r.value / max) * 100)}%`, background: r.color ?? color, opacity: r.muted ? 0.45 : 1 }}
               />
             </span>
-            <span className="tabular whitespace-nowrap text-right text-ink">
+            <span className="tabular min-w-0 text-right text-ink">
               {fmt(r.value)}
               {r.note ? <span className="ml-1.5 text-muted">{r.note}</span> : null}
             </span>

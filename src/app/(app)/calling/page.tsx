@@ -110,7 +110,7 @@ export default async function CallingPage({ searchParams }: { searchParams: Prom
             allLabel="Anyone"
             options={[{ value: "me", label: "Assigned to me" }, { value: "unassigned", label: "Unassigned" }, ...active.map((u) => ({ value: u.id, label: u.name }))]}
           />
-          <SelectFilter param="campaign" label="Campaign" allLabel="All campaigns" options={opts.campaigns.map((c) => ({ value: c.id, label: c.name }))} className="max-w-56" />
+          <SelectFilter param="campaign" label="Campaign" allLabel="All campaigns" options={opts.campaigns.map((c) => ({ value: c.id, label: c.name }))} className="max-w-[min(14rem,100%)]" />
           <SelectFilter param="due" label="Follow-ups" allLabel="All" options={[{ value: "1", label: "Follow-up due" }]} />
           <span className="ml-auto text-xs text-muted">{formatNumber(list.total)} contacts</span>
         </div>

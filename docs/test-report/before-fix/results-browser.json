@@ -1,0 +1,298 @@
+[
+ {
+  "id": "DEV-desktop-1920",
+  "area": "Devices",
+  "title": "desktop-1920: all 18 screens load, no page-level horizontal scroll, no console/network errors",
+  "status": "PASS",
+  "ms": 3,
+  "note": "18 screens OK"
+ },
+ {
+  "id": "DEV-laptop-1366",
+  "area": "Devices",
+  "title": "laptop-1366: all 18 screens load, no page-level horizontal scroll, no console/network errors",
+  "status": "FAIL",
+  "ms": 2,
+  "note": "contact-profile overflow 151px (aside.space-y-4,div.rounded-lg.border.border-line,div.flex.items-start.justify-between)"
+ },
+ {
+  "id": "DEV-tablet-portrait-820",
+  "area": "Devices",
+  "title": "tablet-portrait-820: all 18 screens load, no page-level horizontal scroll, no console/network errors",
+  "status": "FAIL",
+  "ms": 1,
+  "note": "contact-profile overflow 66px ()"
+ },
+ {
+  "id": "DEV-tablet-landscape-1180",
+  "area": "Devices",
+  "title": "tablet-landscape-1180: all 18 screens load, no page-level horizontal scroll, no console/network errors",
+  "status": "FAIL",
+  "ms": 0,
+  "note": "reports overflow 175px ()"
+ },
+ {
+  "id": "DEV-phone-390",
+  "area": "Devices",
+  "title": "phone-390: all 18 screens load, no page-level horizontal scroll, no console/network errors",
+  "status": "FAIL",
+  "ms": 0,
+  "note": "overview overflow 58px (); contact-profile overflow 495px (); reports overflow 313px ()"
+ },
+ {
+  "id": "DEV-phone-small-320",
+  "area": "Devices",
+  "title": "phone-small-320: all 18 screens load, no page-level horizontal scroll, no console/network errors",
+  "status": "FAIL",
+  "ms": 0,
+  "note": "overview overflow 127px (); contact-profile overflow 565px (); reports overflow 383px ()"
+ },
+ {
+  "id": "DEV-charts",
+  "area": "Devices",
+  "title": "Charts render on every viewport and never exceed the screen width",
+  "status": "FAIL",
+  "ms": 0,
+  "note": "phone-390: 5 charts, widest 405px; phone-small-320: 5 charts, widest 405px"
+ },
+ {
+  "id": "DEV-meta",
+  "area": "Devices",
+  "title": "Every screen has a title, lang attribute, viewport meta and one H1",
+  "status": "PASS",
+  "ms": 0,
+  "note": ""
+ },
+ {
+  "id": "DEV-text",
+  "area": "Devices",
+  "title": "No text smaller than 11px on phone",
+  "status": "PASS",
+  "ms": 1,
+  "note": ""
+ },
+ {
+  "id": "A11Y-desktop-1920",
+  "area": "Accessibility",
+  "title": "Automated accessibility scan (axe-core) – desktop-1920",
+  "status": "WARN",
+  "ms": 0,
+  "note": "serious: color-contrast (104 elements)"
+ },
+ {
+  "id": "A11Y-phone-390",
+  "area": "Accessibility",
+  "title": "Automated accessibility scan (axe-core) – phone-390",
+  "status": "WARN",
+  "ms": 0,
+  "note": "serious: color-contrast, scrollable-region-focusable (99 elements)"
+ },
+ {
+  "id": "UX-01",
+  "area": "UX",
+  "title": "Login: wrong password shows a clear error; stays on login",
+  "status": "FAIL",
+  "ms": 20805,
+  "note": "page.click: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('button:has-text(\\'Sign in\\')')\u001b[22m\n"
+ },
+ {
+  "id": "UX-02",
+  "area": "UX",
+  "title": "Login works with keyboard only (Tab, type, Enter) and lands on Overview",
+  "status": "FAIL",
+  "ms": 874,
+  "note": "first Tab does not reach email field"
+ },
+ {
+  "id": "UX-03",
+  "area": "UX",
+  "title": "Phone: sidebar collapses into a menu; menu opens, navigates and closes",
+  "status": "PASS",
+  "ms": 2134,
+  "note": ""
+ },
+ {
+  "id": "UX-04",
+  "area": "UX",
+  "title": "Demo/Live switch shows a clear DEMO banner and back",
+  "status": "PASS",
+  "ms": 4919,
+  "note": ""
+ },
+ {
+  "id": "UX-05",
+  "area": "UX",
+  "title": "Overview filters: date range, campaign, clear – KPIs and URL update",
+  "status": "PASS",
+  "ms": 2886,
+  "note": "all 6458 → 7d 0"
+ },
+ {
+  "id": "UX-06",
+  "area": "UX",
+  "title": "Each chart can switch to an accessible data table",
+  "status": "PASS",
+  "ms": 1769,
+  "note": ""
+ },
+ {
+  "id": "UX-07",
+  "area": "UX",
+  "title": "Contacts: live search (name / digits) and friendly no-results message",
+  "status": "PASS",
+  "ms": 2009,
+  "note": ""
+ },
+ {
+  "id": "UX-08",
+  "area": "UX",
+  "title": "Table sorting: click header toggles descending/ascending correctly",
+  "status": "PASS",
+  "ms": 1753,
+  "note": ""
+ },
+ {
+  "id": "UX-09",
+  "area": "UX",
+  "title": "Pagination: Next/Prev change rows and keep sort/filter",
+  "status": "PASS",
+  "ms": 1715,
+  "note": ""
+ },
+ {
+  "id": "UX-10",
+  "area": "UX",
+  "title": "Segmentation: clicking a category card opens its own detailed list",
+  "status": "PASS",
+  "ms": 2357,
+  "note": ""
+ },
+ {
+  "id": "UX-11",
+  "area": "UX",
+  "title": "Contact profile: reveal number, record a call, history updates",
+  "status": "PASS",
+  "ms": 2925,
+  "note": ""
+ },
+ {
+  "id": "UX-12",
+  "area": "UX",
+  "title": "Calling list: select rows, bulk-assign to a team member",
+  "status": "PASS",
+  "ms": 1196,
+  "note": ""
+ },
+ {
+  "id": "UX-13",
+  "area": "UX",
+  "title": "Review queue: resolve an item from the UI; list shrinks",
+  "status": "PASS",
+  "ms": 2419,
+  "note": ""
+ },
+ {
+  "id": "UX-14",
+  "area": "UX",
+  "title": "Import wizard (browser): upload → mapping → validate → import → summary",
+  "status": "PASS",
+  "ms": 3603,
+  "note": ""
+ },
+ {
+  "id": "UX-15",
+  "area": "UX",
+  "title": "Settings: change threshold, save, value persists after reload",
+  "status": "PASS",
+  "ms": 7369,
+  "note": ""
+ },
+ {
+  "id": "UX-16",
+  "area": "UX",
+  "title": "Reports: generate from the UI, view, download PDF",
+  "status": "PASS",
+  "ms": 1914,
+  "note": ""
+ },
+ {
+  "id": "UX-17",
+  "area": "UX",
+  "title": "Print view hides navigation chrome (report page)",
+  "status": "PASS",
+  "ms": 749,
+  "note": ""
+ },
+ {
+  "id": "UX-18",
+  "area": "UX",
+  "title": "Network failure on save shows an error message (never silent)",
+  "status": "PASS",
+  "ms": 969,
+  "note": ""
+ },
+ {
+  "id": "UX-19",
+  "area": "UX",
+  "title": "Unknown record shows a friendly 'not found' page (no crash screen)",
+  "status": "FAIL",
+  "ms": 1093,
+  "note": "crash screen for bad campaign id"
+ },
+ {
+  "id": "UX-20",
+  "area": "UX",
+  "title": "Browser Back keeps filters (history works)",
+  "status": "PASS",
+  "ms": 4326,
+  "note": ""
+ },
+ {
+  "id": "UX-21",
+  "area": "UX",
+  "title": "Session expiry sends user to login; sign-in returns to the app",
+  "status": "FAIL",
+  "ms": 20949,
+  "note": "page.waitForURL: Timeout 20000ms exceeded.\n=========================== logs ===========================\nwaiting for navigation until \"load\"\n  navigated to \"http://localhost:3124/setup\"\n============================================================"
+ },
+ {
+  "id": "UX-22",
+  "area": "UX",
+  "title": "Double-click on 'Record call' submits only once",
+  "status": "FAIL",
+  "ms": 3467,
+  "note": "note recorded 2 times"
+ },
+ {
+  "id": "UX-23",
+  "area": "UX",
+  "title": "200% text zoom on phone: no page-level horizontal scroll (Overview, Contacts, Profile)",
+  "status": "FAIL",
+  "ms": 5428,
+  "note": "/: 257px; /contacts: 204px; /contacts/074ecb48-3791-4d58-a643-6a703fa39154: 1232px"
+ },
+ {
+  "id": "UX-24",
+  "area": "UX",
+  "title": "Keyboard: Tab order reaches nav, controls show a visible focus ring",
+  "status": "WARN",
+  "ms": 2057,
+  "note": "no 'skip to content' link: keyboard users tab through all 8 nav links on every page"
+ },
+ {
+  "id": "UX-25",
+  "area": "UX",
+  "title": "Slow network (Fast-3G + 4× CPU): Overview shows content within 10 s",
+  "status": "PASS",
+  "ms": 2440,
+  "note": "KPIs visible after 2.1s"
+ },
+ {
+  "id": "UX-26",
+  "area": "UX",
+  "title": "Microsoft Edge smoke test: sign in and load 10 key screens without errors",
+  "status": "PASS",
+  "ms": 15120,
+  "note": ""
+ }
+]

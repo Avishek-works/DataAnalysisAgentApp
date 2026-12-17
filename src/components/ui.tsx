@@ -47,7 +47,7 @@ export type ButtonVariant = keyof typeof btn;
 
 export function buttonClass(variant: ButtonVariant = "secondary", size: "sm" | "md" = "md") {
   return cn(
-    "inline-flex items-center justify-center gap-1.5 rounded-md border font-medium transition-colors disabled:cursor-not-allowed disabled:opacity-50 whitespace-nowrap",
+    "inline-flex items-center justify-center gap-1.5 rounded-md border font-medium transition-colors disabled:cursor-not-allowed disabled:opacity-50 whitespace-nowrap max-w-full overflow-hidden",
     size === "sm" ? "h-8 px-2.5 text-xs" : "h-9 px-3.5 text-sm",
     btn[variant],
   );

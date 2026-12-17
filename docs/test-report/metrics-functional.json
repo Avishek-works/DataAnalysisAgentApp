@@ -1,0 +1,30 @@
+{
+ "imports": {
+  "sending": {
+   "rows": 6446,
+   "ms": 5102
+  },
+  "delivery": {
+   "rows": 6444,
+   "ms": 3054
+  },
+  "reg1": {
+   "rows": 248,
+   "ms": 1341
+  },
+  "reg2": {
+   "rows": 285,
+   "ms": 1485
+  }
+ },
+ "timings": {
+  "demoSeedMs": 7465,
+  "settingsRecomputeMs": 1854,
+  "reportGenMs": 447,
+  "pdfMs": 154
+ },
+ "proc": {
+  "rssMB": 576,
+  "cpuSec": 106
+ }
+}

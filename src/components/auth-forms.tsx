@@ -28,7 +28,7 @@ export function LoginForm() {
         setBusy(true);
         setError(null);
         try {
-          await apiFetch("/api/auth/login", { method: "POST", json: { email: f.get("email"), password: f.get("password") } });
+          await apiFetch("/api/auth/login", { method: "POST", noAuthRedirect: true, json: { email: f.get("email"), password: f.get("password") } });
           window.location.href = "/";
         } catch (err) {
           setError((err as Error).message);

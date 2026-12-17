@@ -16,6 +16,7 @@ type Ev = { at: Date; kind: string; title: string; detail?: string | null; tone:
 export default async function ContactPage({ params }: { params: Promise<{ id: string }> }) {
   const user = await requirePageUser();
   const { id } = await params;
+  if (!/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(id)) notFound();
   const dataset = await getDataset();
   const d = await getContactDetail(dataset, id);
   if (!d) notFound();
@@ -91,7 +92,7 @@ export default async function ContactPage({ params }: { params: Promise<{ id: st
         </Notice>
       ) : null}
 
-      <div className="grid gap-4 xl:grid-cols-[1fr_360px]">
+      <div className="grid gap-4 xl:grid-cols-[minmax(0,1fr)_360px]">
         <div className="space-y-4">
           <Card>
             <CardHeader title="Why this contact is here" subtitle="Generated from the stored records only" />
@@ -204,10 +205,10 @@ export default async function ContactPage({ params }: { params: Promise<{ id: st
             <CardHeader title="Activity timeline" subtitle={`${tl.length} events, newest first`} />
             <ol className="relative space-y-0 px-5 py-4">
               {tl.slice(0, 150).map((e, i) => (
-                <li key={i} className="grid grid-cols-[120px_1fr] gap-4 border-l border-line py-2 pl-4">
+                <li key={i} className="grid grid-cols-[120px_minmax(0,1fr)] gap-4 border-l border-line py-2 pl-4">
                   <span className="tabular text-xs text-muted">{formatDateTime(e.at)}</span>
                   <div>
-                    <div className="flex items-center gap-2 text-sm">
+                    <div className="flex flex-wrap items-center gap-2 text-sm">
                       <Badge tone={e.tone}>{e.kind}</Badge>
                       <span>{e.title}</span>
                     </div>

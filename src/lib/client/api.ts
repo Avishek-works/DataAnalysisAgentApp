@@ -2,15 +2,15 @@
 
 export class ApiError extends Error {}
 
-export async function apiFetch<T = unknown>(url: string, init: RequestInit & { json?: unknown } = {}): Promise<T> {
-  const { json, headers, ...rest } = init;
+export async function apiFetch<T = unknown>(url: string, init: RequestInit & { json?: unknown; noAuthRedirect?: boolean } = {}): Promise<T> {
+  const { json, headers, noAuthRedirect, ...rest } = init;
   const res = await fetch(url, {
     ...rest,
     headers: { ...(json !== undefined ? { "Content-Type": "application/json" } : {}), ...headers },
     body: json !== undefined ? JSON.stringify(json) : rest.body,
     credentials: "same-origin",
   });
-  if (res.status === 401) {
+  if (res.status === 401 && !noAuthRedirect) {
     window.location.href = "/login";
     throw new ApiError("Session expired.");
   }

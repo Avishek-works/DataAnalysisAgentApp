@@ -5,6 +5,8 @@ import type { AppSettings } from "@/lib/domain/settings";
 import { isSegment, type Dataset, type SegmentKey } from "@/lib/shared/constants";
 import { getDb, schema } from "../db";
 
+const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
+
 export type SearchParams = Record<string, string | string[] | undefined>;
 
 export function sp(params: SearchParams, key: string): string | undefined {
@@ -57,7 +59,8 @@ export async function parseFilters(dataset: Dataset, params: SearchParams, now =
   if (campaign || influencer || broker) {
     const db = await getDb();
     const conds: SQL[] = [eq(schema.campaigns.dataset, dataset)];
-    if (campaign) conds.push(eq(schema.campaigns.id, campaign));
+    // a non-UUID id can never match; avoid a DB cast error and just return no campaigns
+    if (campaign) conds.push(UUID_RE.test(campaign) ? eq(schema.campaigns.id, campaign) : sql`false`);
     if (influencer) conds.push(ilike(schema.campaigns.influencer, influencer));
     if (broker) conds.push(ilike(schema.campaigns.broker, broker));
     const rows = await db

@@ -1,0 +1,87 @@
+PASS AUTH-01 Signed-out visitor is redirected to /login
+PASS AUTH-02 Every API route rejects anonymous callers (401)  – 12 endpoints checked
+PASS AUTH-03 First-run setup rejects weak passwords
+PASS AUTH-04 First-run setup creates administrator and signs in
+PASS AUTH-05 Setup page is disabled after first admin (409)
+PASS AUTH-06 Session cookie is HttpOnly, SameSite=Lax, Secure
+PASS AUTH-07 Wrong password and unknown user give the same generic message
+PASS AUTH-08 Brute force is throttled (429 after repeated failures)
+PASS AUTH-09 Lock-out cannot be bypassed by spoofing X-Forwarded-For
+PASS AUTH-10 Cross-origin / cross-site state changes are blocked (403)
+PASS AUTH-11 Security headers present, no X-Powered-By
+PASS AUTH-12 Logout invalidates the session server-side
+PASS RBAC-00 Admin creates analyst and calling-team users
+PASS RBAC-01 Calling-team role: can export calling list, cannot import/export data/settings/users/delete  – 11 permission checks
+PASS RBAC-02 Analyst role: can import/export/report, cannot change settings, users, delete  – 8 permission checks
+PASS RBAC-03 Pages respect roles (caller cannot open Data Imports > new)
+PASS RBAC-04 Admin password reset revokes that user's sessions
+WARN RBAC-05 Last active administrator cannot be demoted or disabled  – admin id is truncated in the audit UI, so the last-admin guard could not be driven from outside; verified by c
+PASS DATA-00 Fresh live dataset shows a clear empty state (no fake data)
+PASS IMP-01 Report type auto-detected (confident) for all 4 sample files
+PASS IMP-02 Header row found below title rows (row 4 in broker files)
+PASS IMP-03 Column mapping proposed for required fields (phone present in all)  – sending maps 9 fields
+PASS IMP-04 Sending report imports; every row accounted for (nothing silently dropped)  – 6446 rows: 6311 imported, 135 flagged for review, 0 invalid in 4.6s
+PASS IMP-05 Delivery report matches messages by Message ID (no new messages created)  – 6444/6444 matched in 2.8s
+PASS IMP-06 Cumulative weekly broker reports: only new/changed rows counted  – 285 unique registrations across two overlapping reports
+PASS IMP-07 Re-uploading the same file warns and adds nothing (no double count)  – messages stayed at 6446
+PASS IMP-08 Invalid uploads rejected with clear status (html-as-csv, txt, empty, fake xlsx, legacy xls, >25MB)
+PASS IMP-09 Hostile file name is sanitised (path traversal)
+PASS IMP-10 Messy CSV: unusual headers auto-mapped, type detected
+PASS IMP-11 Messy CSV: dry-run preview counts match what the import then does
+PASS IMP-12 Messy CSV: import outcome (1 missing-phone invalid, 1 duplicate, bad numbers flagged for review)  – imported 11, review 2, invalid 1, duplicate 1
+WARN IMP-13 Error report downloads (CSV + Excel) and lists rejected/duplicate rows  – row with unreadable date ('yesterday') was imported but is NOT listed in the issue report (imported-with-warni
+PASS IMP-14 Required field must be mapped before import (400); wrong mapping flagged in preview
+PASS IMP-15 Import status endpoint: unknown id returns 404
+PASS IMP-16 Deleting a delivery report that updated earlier messages is refused (409)
+PASS IMP-17 Deleting an independent import removes its records and orphan contacts
+PASS IMP-18 Import blocked in demo mode (409)
+PASS DEMO-01 Admin generates labelled demo dataset (separate from live)  – 2839 demo contacts in 7.6s
+PASS DEMO-02 Live and demo data never mix (counts differ; live contact list has no demo contact)
+PASS SEG-01 Contacts export: every mobile appears once (deduplicated master list)  – 2825 unique contacts
+PASS SEG-02 Segment counts: each contact in exactly one of the 7 segments; page totals equal export  – Opted=51 Engaged=421 Converted=181 High-priority=1189 Potential=678 Delivery=282 Unmatched=23
+PASS SEG-03 Converted/opted-out/failed/needs-review contacts are never calling-eligible
+PASS SEG-04 A converted contact is never in a follow-up segment (Registered=yes ⇔ Converted)
+PASS SEG-05 Failed deliveries never count as delivered (failure segment has 0 delivered)
+PASS SEG-06 High-priority = ≥2 delivered; Potential < 2 delivered (default threshold)
+PASS SEG-07 Message and delivered totals reconcile with the dashboard KPIs  – 6459 messages, 5641 delivered
+PASS SEG-08 Calling export excludes opted-out, converted, invalid contacts; priorities only High/Medium/Low  – 2288 eligible contacts, sorted by score
+PASS SEG-09 Messy import: STOP reply → opted out; bad numbers flagged; foreign number kept foreign
+PASS ATT-01 Converted export shows confirmed / probable / ambiguous / unattributed; ambiguous never forced to one campaign  – {"confirmed":131,"probable":46,"ambiguous":4}
+PASS ATT-02 Registration date kept separate from import date (profile shows both)
+PASS CALL-01 Opt-out removes contact from calling list instantly and shows 'Do not contact'
+PASS CALL-02 Reversing an opt-out requires analyst/admin with reason (caller refused)
+PASS CALL-03 Calling-team user can log a call; outcome appears in history and changes priority  – score 55 → 70
+PASS CALL-04 Outcome rules: not-interested / number-unavailable / already-registered → not eligible
+PASS CALL-05 'Do not contact' call outcome opts the contact out automatically
+PASS CALL-06 Repeated 'unable to reach' lowers then removes from calling list (max attempts)
+PASS CALL-07 Mark converted (verified) moves contact to Converted and out of calling list; undo works
+PASS CALL-08 Assignment: bulk assign (analyst), caller can only assign to self
+PASS CALL-09 Scheduled follow-up date can be set and cleared
+PASS CALL-10 Notes can be added; empty / oversized notes rejected
+PASS CALL-11 Contact profile explains the segment from real records
+PASS CALL-12 Phone numbers masked in lists; reveal is audit-logged
+PASS REV-01 Unlinked registrations appear in the review queue with open items  – 25 open items on page 1: low_confidence_match, unmatched_registration
+PASS REV-02 Review item can be resolved ('not a WhatsApp contact') and reopened; analyst only
+PASS REV-03 Name-only match is queued, never auto-merged (candidates listed for a human)
+PASS SET-01 Settings validate input (medium ≥ high rejected; out-of-range rejected; analyst forbidden)
+PASS SET-02 Raising the high-priority threshold re-segments contacts automatically (2→3→2)  – HP 1189→601, Potential 677→1265; recalculation 3863ms (incl. demo)
+PASS SET-03 'Mask phones in exports' setting masks contact export but not calling list
+PASS EXP-01 CSV opens cleanly in Excel (UTF-8 BOM) with expected columns
+PASS EXP-02 Formula-injection names (=, +, @) are neutralised; phone numbers untouched
+PASS EXP-03 Excel export opens and matches the CSV row count
+PASS EXP-04 Campaign analysis export works; exports are audit-logged
+PASS REP-01 Weekly report generates with all required sections  – generated in 453ms
+PASS REP-02 Report numbers match the dashboard for the same date range
+PASS REP-03 PDF download is a valid, multi-section PDF  – 4 pages, 14 KB, 168ms
+PASS REP-04 Excel download has metrics, campaigns, segments, calling, narrative sheets
+PASS REP-05 AI narrative requested but not configured → falls back to rule-based text, says so
+PASS REP-06 Report can be filtered by campaign / influencer / broker
+PASS REP-07 Bad periods rejected (400); deleted report returns 404
+PASS SEC-01 XSS: script/HTML in imported names is escaped everywhere
+PASS SEC-02 SQL-injection style input in search/sort/direction/page is harmless
+PASS SEC-03 Malformed IDs in filters do not crash pages (campaign=not-a-uuid)
+PASS SEC-04 Error responses never leak stack traces / SQL / file paths
+FAIL SEC-06 Malformed IDs in API paths give 4xx, not 500  – HTTP 500 for: PATCH /api/contacts/not-a-uuid=500; POST /api/contacts/xyz/calls=500; POST /api/contacts/xyz/not
+PASS SEC-05 Right-to-erasure removes contact, history and source-row copies
+
+TOTAL 85 {"PASS":82,"WARN":2,"FAIL":1}

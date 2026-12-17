@@ -36,6 +36,8 @@ function checkOrigin(req: NextRequest) {
   }
 }
 
+const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
+
 type Handler<P> = (req: NextRequest, ctx: ApiContext, params: P) => Promise<Response>;
 
 /**
@@ -51,6 +53,9 @@ export function api<P = Record<string, string>>(permission: Permission | null, h
       if (permission && !can(user.role, permission)) throw new HttpError(403, "You do not have permission for this action.");
       const dataset = await getDataset();
       const params = (await routeCtx?.params) ?? ({} as P);
+      for (const [k, v] of Object.entries(params as Record<string, unknown>)) {
+        if (/id$/i.test(k) && typeof v === "string" && !UUID_RE.test(v)) throw new HttpError(404, "Not found.");
+      }
       return await handler(req, { user, dataset }, params);
     } catch (err) {
       return errorResponse(err);

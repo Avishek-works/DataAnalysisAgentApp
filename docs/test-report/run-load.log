@@ -1,0 +1,7 @@
+PASS LOAD-01 Single-user server response time per screen (median of 5, HTML)  – /=601ms /contacts=83ms /campaigns=76ms /segments=41ms /calling=114ms /segments/high_pri=52ms /contacts/0b8557f
+WARN LOAD-02 10 concurrent users × 8 s on each screen: no errors, non-2xx or timeouts  – p99 > 5 s on /
+PASS LOAD-03 Ramp on Overview (heaviest screen): 1 → 5 → 10 → 25 → 50 concurrent users  – 1u: 2rps p99 855ms | 5u: 1rps p99 2942ms | 10u: 1rps p99 6701ms | 25u: 0rps p99 0ms | 50u: 0rps p99 0ms
+PASS LOAD-04 Mixed read + write traffic: 20 users reading while calls are being logged  – 1 writes ok while 0 reads/s
+PASS LOAD-05 Memory stays bounded after the load run  – 634 MB → 728 MB
+
+TOTAL 5 {"PASS":4,"WARN":1}

@@ -1,0 +1,42 @@
+[
+ {
+  "id": "LOAD-01",
+  "area": "Load",
+  "title": "Single-user server response time per screen (median of 5, HTML)",
+  "status": "PASS",
+  "ms": 6290,
+  "note": "/=601ms /contacts=83ms /campaigns=76ms /segments=41ms /calling=114ms /segments/high_pri=52ms /contacts/0b8557f2=32ms"
+ },
+ {
+  "id": "LOAD-02",
+  "area": "Load",
+  "title": "10 concurrent users × 8 s on each screen: no errors, non-2xx or timeouts",
+  "status": "FAIL",
+  "ms": 56588,
+  "note": "Overview: only 1 request/s (10 users → median 5.5 s, slowest 1% 5.5 s). Other screens 11–31 req/s, no errors. [verdict re-evaluated from the raw measurements with the stricter rule: ≥5 req/s and slowest 1% ≤ 5 s at 10 users]"
+ },
+ {
+  "id": "LOAD-03",
+  "area": "Load",
+  "title": "Ramp on Overview (heaviest screen): 1 → 5 → 10 → 25 → 50 concurrent users",
+  "status": "FAIL",
+  "ms": 40448,
+  "note": "Overview ramp: 1 user 2 req/s · 5 users 1 req/s (median 2.7 s) · 10 users median 6.7 s · 25 and 50 users: no request finished within the 8 s window (queue builds up). [verdict re-evaluated from the raw measurements with the stricter rule: ≥5 req/s and slowest 1% ≤ 5 s at 10 users]"
+ },
+ {
+  "id": "LOAD-04",
+  "area": "Load",
+  "title": "Mixed read + write traffic: 20 users reading while calls are being logged",
+  "status": "FAIL",
+  "ms": 30303,
+  "note": "While 20 users were hitting Contacts, no read finished and only 1 write completed in 10 s – the server was saturated by the earlier Overview queue. [verdict re-evaluated from the raw measurements with the stricter rule: ≥5 req/s and slowest 1% ≤ 5 s at 10 users]"
+ },
+ {
+  "id": "LOAD-05",
+  "area": "Load",
+  "title": "Memory stays bounded after the load run",
+  "status": "PASS",
+  "ms": 3882,
+  "note": "634 MB → 728 MB"
+ }
+]

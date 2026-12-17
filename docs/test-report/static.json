@@ -1,0 +1,19 @@
+{
+ "rows": [
+  {
+   "name": "TypeScript type-check",
+   "status": "PASS",
+   "note": "0 errors"
+  },
+  {
+   "name": "Lint (src)",
+   "status": "WARN",
+   "note": "0 errors, 5 minor warnings (internal links using window.location, one unused import)"
+  },
+  {
+   "name": "Production build",
+   "status": "PASS",
+   "note": "next build compiles; 45 routes; one tracing warning in storage.ts"
+  }
+ ]
+}

@@ -1,0 +1,218 @@
+[
+ {
+  "device": "desktop-1920",
+  "page": "overview",
+  "id": "heading-order",
+  "impact": "moderate",
+  "nodes": 1,
+  "help": "Heading levels should only increase by one"
+ },
+ {
+  "device": "desktop-1920",
+  "page": "campaigns",
+  "id": "empty-table-header",
+  "impact": "minor",
+  "nodes": 1,
+  "help": "Table header text should not be empty"
+ },
+ {
+  "device": "desktop-1920",
+  "page": "campaign-detail",
+  "id": "color-contrast",
+  "impact": "serious",
+  "nodes": 3,
+  "help": "Elements must meet minimum color contrast ratio thresholds"
+ },
+ {
+  "device": "desktop-1920",
+  "page": "campaign-detail",
+  "id": "heading-order",
+  "impact": "moderate",
+  "nodes": 1,
+  "help": "Heading levels should only increase by one"
+ },
+ {
+  "device": "desktop-1920",
+  "page": "segment-high-priority",
+  "id": "color-contrast",
+  "impact": "serious",
+  "nodes": 25,
+  "help": "Elements must meet minimum color contrast ratio thresholds"
+ },
+ {
+  "device": "desktop-1920",
+  "page": "calling",
+  "id": "color-contrast",
+  "impact": "serious",
+  "nodes": 50,
+  "help": "Elements must meet minimum color contrast ratio thresholds"
+ },
+ {
+  "device": "desktop-1920",
+  "page": "contacts",
+  "id": "color-contrast",
+  "impact": "serious",
+  "nodes": 18,
+  "help": "Elements must meet minimum color contrast ratio thresholds"
+ },
+ {
+  "device": "desktop-1920",
+  "page": "contact-profile",
+  "id": "color-contrast",
+  "impact": "serious",
+  "nodes": 1,
+  "help": "Elements must meet minimum color contrast ratio thresholds"
+ },
+ {
+  "device": "desktop-1920",
+  "page": "contact-profile",
+  "id": "landmark-unique",
+  "impact": "moderate",
+  "nodes": 1,
+  "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination"
+ },
+ {
+  "device": "desktop-1920",
+  "page": "reports",
+  "id": "empty-table-header",
+  "impact": "minor",
+  "nodes": 1,
+  "help": "Table header text should not be empty"
+ },
+ {
+  "device": "desktop-1920",
+  "page": "imports",
+  "id": "color-contrast",
+  "impact": "serious",
+  "nodes": 6,
+  "help": "Elements must meet minimum color contrast ratio thresholds"
+ },
+ {
+  "device": "desktop-1920",
+  "page": "import-new",
+  "id": "landmark-unique",
+  "impact": "moderate",
+  "nodes": 1,
+  "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination"
+ },
+ {
+  "device": "desktop-1920",
+  "page": "settings-team",
+  "id": "color-contrast",
+  "impact": "serious",
+  "nodes": 1,
+  "help": "Elements must meet minimum color contrast ratio thresholds"
+ },
+ {
+  "device": "desktop-1920",
+  "page": "settings-team",
+  "id": "empty-table-header",
+  "impact": "minor",
+  "nodes": 1,
+  "help": "Table header text should not be empty"
+ },
+ {
+  "device": "phone-390",
+  "page": "overview",
+  "id": "heading-order",
+  "impact": "moderate",
+  "nodes": 1,
+  "help": "Heading levels should only increase by one"
+ },
+ {
+  "device": "phone-390",
+  "page": "campaigns",
+  "id": "empty-table-header",
+  "impact": "minor",
+  "nodes": 1,
+  "help": "Table header text should not be empty"
+ },
+ {
+  "device": "phone-390",
+  "page": "campaign-detail",
+  "id": "color-contrast",
+  "impact": "serious",
+  "nodes": 3,
+  "help": "Elements must meet minimum color contrast ratio thresholds"
+ },
+ {
+  "device": "phone-390",
+  "page": "campaign-detail",
+  "id": "heading-order",
+  "impact": "moderate",
+  "nodes": 1,
+  "help": "Heading levels should only increase by one"
+ },
+ {
+  "device": "phone-390",
+  "page": "segment-high-priority",
+  "id": "color-contrast",
+  "impact": "serious",
+  "nodes": 25,
+  "help": "Elements must meet minimum color contrast ratio thresholds"
+ },
+ {
+  "device": "phone-390",
+  "page": "calling",
+  "id": "color-contrast",
+  "impact": "serious",
+  "nodes": 50,
+  "help": "Elements must meet minimum color contrast ratio thresholds"
+ },
+ {
+  "device": "phone-390",
+  "page": "contacts",
+  "id": "color-contrast",
+  "impact": "serious",
+  "nodes": 18,
+  "help": "Elements must meet minimum color contrast ratio thresholds"
+ },
+ {
+  "device": "phone-390",
+  "page": "contact-profile",
+  "id": "color-contrast",
+  "impact": "serious",
+  "nodes": 1,
+  "help": "Elements must meet minimum color contrast ratio thresholds"
+ },
+ {
+  "device": "phone-390",
+  "page": "contact-profile",
+  "id": "scrollable-region-focusable",
+  "impact": "serious",
+  "nodes": 1,
+  "help": "Scrollable region must have keyboard access"
+ },
+ {
+  "device": "phone-390",
+  "page": "reports",
+  "id": "empty-table-header",
+  "impact": "minor",
+  "nodes": 1,
+  "help": "Table header text should not be empty"
+ },
+ {
+  "device": "phone-390",
+  "page": "settings-team",
+  "id": "color-contrast",
+  "impact": "serious",
+  "nodes": 1,
+  "help": "Elements must meet minimum color contrast ratio thresholds"
+ },
+ {
+  "device": "phone-390",
+  "page": "settings-team",
+  "id": "empty-table-header",
+  "impact": "minor",
+  "nodes": 1,
+  "help": "Table header text should not be empty"
+ },
+ {
+  "device": "phone-390",
+  "page": "settings-audit",
+  "id": "scrollable-region-focusable",
+  "impact": "serious",
+  "nodes": 1,
+  "help": "Scrollable region must have keyboard access"
+ }
+]

@@ -1,7 +1,7 @@
 "use client";
 
 import { useRouter } from "next/navigation";
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { Copy, Eye, Loader2 } from "lucide-react";
 import { apiFetch } from "@/lib/client/api";
 import { cn } from "@/lib/shared/cn";
@@ -13,7 +13,10 @@ function useMutation() {
   const router = useRouter();
   const [busy, setBusy] = useState(false);
   const [msg, setMsg] = useState<{ ok: boolean; text: string } | null>(null);
+  const lock = useRef(false);
   const run = async (fn: () => Promise<unknown>, ok?: string) => {
+    if (lock.current) return false; // ignore double-submit while a request is in flight
+    lock.current = true;
     setBusy(true);
     setMsg(null);
     try {
@@ -25,6 +28,7 @@ function useMutation() {
       setMsg({ ok: false, text: (e as Error).message });
       return false;
     } finally {
+      lock.current = false;
       setBusy(false);
     }
   };

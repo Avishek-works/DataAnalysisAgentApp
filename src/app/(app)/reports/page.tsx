@@ -26,7 +26,7 @@ export default async function ReportsPage() {
         title="Weekly intelligence reports"
         description="Reports are built from imported records only. Every figure is computed by the system; the optional AI layer only rewrites the narrative from aggregated figures and is checked against them."
       />
-      <div className="grid gap-4 lg:grid-cols-[380px_1fr]">
+      <div className="grid gap-4 lg:grid-cols-[380px_minmax(0,1fr)]">
         <div>
           {canGenerate ? (
             <Card>

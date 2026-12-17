@@ -62,3 +62,13 @@ body {
     padding: 0 !important;
   }
 }
+
+/* Responsive safety net: grid/flex children may shrink below their content width, and a bare
+   `grid` is one flexible column. Without this, wide tables/charts push the whole page sideways
+   on phones and tablets. Tailwind utilities (grid-cols-*, min-w-*) still override these. */
+@layer base {
+  .grid { grid-template-columns: minmax(0, 1fr); }
+  .grid > *, main > * { min-width: 0; }
+  main { min-width: 0; overflow-wrap: anywhere; }
+  main select, main input:not([type=checkbox]):not([type=radio]), main textarea { max-width: 100%; }
+}

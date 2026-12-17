@@ -1,0 +1,10 @@
+PASS SCALE-message Import 40,000-row message report (5.9 MB)  – upload+preview 1.9s, import+recalc 43.5s (921 rows/s)
+PASS SCALE-delivery Import 40,000-row delivery report (3.1 MB)  – upload+preview 3.1s, import+recalc 35.5s (1128 rows/s)
+PASS SCALE-recompute Full recalculation of segments/scores after the big import  – 14.4s for 26,827 contacts
+WARN SCALE-pages Screen response time with the large data set (single user, median of 5)  – >3 s: / 5185ms
+PASS SCALE-export Export the full contact list (CSV and Excel)  – CSV 36.2s (11 MB), Excel 41.7s (1.8 MB)
+PASS SCALE-load 10 concurrent users on Overview and Contacts with the large data set  – / 0rps p99 0ms | /contacts 0rps p99 0ms
+PASS SCALE-report Weekly report + PDF generation with the large data set  – report 34.5s, PDF 0.1s
+PASS SCALE-memory Server memory after the large import and load  – 729 MB before → 784 MB after
+
+TOTAL 8 {"PASS":7,"WARN":1}

@@ -1,0 +1,145 @@
+{
+ "mode": "scale",
+ "rows": 40000,
+ "procStart": {
+  "rssMB": 729,
+  "cpuSec": 309
+ },
+ "imports": {
+  "message": {
+   "rows": 40000,
+   "uploadAndPreviewMs": 1909,
+   "importMs": 43450,
+   "rowsPerSec": 921,
+   "imported": 40000,
+   "updated": 0,
+   "review": 0,
+   "duplicate": 0,
+   "invalid": 0,
+   "proc": {
+    "rssMB": 791,
+    "cpuSec": 356
+   }
+  },
+  "delivery": {
+   "rows": 40000,
+   "uploadAndPreviewMs": 3071,
+   "importMs": 35456,
+   "rowsPerSec": 1128,
+   "imported": 0,
+   "updated": 40000,
+   "review": 0,
+   "duplicate": 0,
+   "invalid": 0,
+   "proc": {
+    "rssMB": 776,
+    "cpuSec": 396
+   }
+  }
+ },
+ "recomputeMs": 14416,
+ "single": [
+  {
+   "url": "/",
+   "median": 5185,
+   "max": 5365,
+   "min": 5074,
+   "kb": 79
+  },
+  {
+   "url": "/campaigns",
+   "median": 551,
+   "max": 583,
+   "min": 503,
+   "kb": 118
+  },
+  {
+   "url": "/segments",
+   "median": 85,
+   "max": 87,
+   "min": 79,
+   "kb": 41
+  },
+  {
+   "url": "/calling",
+   "median": 284,
+   "max": 290,
+   "min": 269,
+   "kb": 145
+  },
+  {
+   "url": "/contacts",
+   "median": 199,
+   "max": 231,
+   "min": 180,
+   "kb": 125
+  },
+  {
+   "url": "/segments/high_priority",
+   "median": 99,
+   "max": 135,
+   "min": 92,
+   "kb": 110
+  },
+  {
+   "url": "/contacts/0b8557f2-caf8-43a8-893d-ab9d2ed1f7f3",
+   "median": 42,
+   "max": 55,
+   "min": 36,
+   "kb": 81
+  },
+  {
+   "url": "/contacts?q=Scale+Person+123",
+   "median": 299,
+   "max": 313,
+   "min": 292,
+   "kb": 124
+  }
+ ],
+ "export": {
+  "csvMs": 36181,
+  "csvMB": 11,
+  "xlsxMs": 41656,
+  "xlsxMB": 1.8
+ },
+ "load": [
+  {
+   "url": "/",
+   "connections": 10,
+   "duration": 10,
+   "rps": 0,
+   "p50": 0,
+   "p97": 0,
+   "p99": 0,
+   "max": 0,
+   "ok2xx": 0,
+   "non2xx": 0,
+   "errors": 0,
+   "timeouts": 0,
+   "mbps": 0
+  },
+  {
+   "url": "/contacts",
+   "connections": 10,
+   "duration": 10,
+   "rps": 0,
+   "p50": 0,
+   "p97": 0,
+   "p99": 0,
+   "max": 0,
+   "ok2xx": 0,
+   "non2xx": 0,
+   "errors": 0,
+   "timeouts": 0,
+   "mbps": 0
+  }
+ ],
+ "report": {
+  "genMs": 34463,
+  "pdfMs": 131
+ },
+ "procEnd": {
+  "rssMB": 784,
+  "cpuSec": 576
+ }
+}

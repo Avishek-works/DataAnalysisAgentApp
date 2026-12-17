@@ -53,7 +53,7 @@ export function ReviewActions({
       {hasRegistration && kind !== "name_conflict" && kind !== "identifier_conflict" ? (
         <div className="flex flex-wrap items-center gap-1.5">
           {candidates.length ? (
-            <select value={pick} onChange={(e) => setPick(e.target.value)} className={cn(inputClass, "h-8 max-w-56 text-xs")} aria-label="Candidate contact">
+            <select value={pick} onChange={(e) => setPick(e.target.value)} className={cn(inputClass, "h-8 max-w-[min(14rem,100%)] text-xs")} aria-label="Candidate contact">
               {candidates.map((c) => (
                 <option key={c.id} value={c.id}>{c.label}</option>
               ))}

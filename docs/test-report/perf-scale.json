@@ -1,0 +1,482 @@
+[
+ {
+  "tag": "scale",
+  "device": "laptop-1366",
+  "throttled": false,
+  "page": "overview",
+  "status": 200,
+  "cold": {
+   "ttfb": 5549,
+   "fcp": 5876,
+   "lcp": 6276,
+   "cls": 0,
+   "load": 5880,
+   "idle": 7215,
+   "transferKB": 376,
+   "jsKB": 286,
+   "requests": 35,
+   "charts": 5
+  },
+  "warm": {
+   "ttfb": 5375,
+   "fcp": 5648,
+   "lcp": 6032,
+   "cls": 0,
+   "load": 5749,
+   "idle": 7071,
+   "transferKB": 31,
+   "jsKB": 0,
+   "requests": 35
+  }
+ },
+ {
+  "tag": "scale",
+  "device": "laptop-1366",
+  "throttled": false,
+  "page": "campaigns",
+  "status": 200,
+  "cold": {
+   "ttfb": 596,
+   "fcp": 904,
+   "lcp": 904,
+   "cls": 0,
+   "load": 979,
+   "idle": 1766,
+   "transferKB": 245,
+   "jsKB": 159,
+   "requests": 29,
+   "charts": 0
+  },
+  "warm": {
+   "ttfb": 718,
+   "fcp": 1104,
+   "lcp": 1104,
+   "cls": 0,
+   "load": 989,
+   "idle": 2139,
+   "transferKB": 27,
+   "jsKB": 0,
+   "requests": 29
+  }
+ },
+ {
+  "tag": "scale",
+  "device": "laptop-1366",
+  "throttled": false,
+  "page": "segments",
+  "status": 200,
+  "cold": {
+   "ttfb": 138,
+   "fcp": 404,
+   "lcp": 404,
+   "cls": 0,
+   "load": 469,
+   "idle": 1251,
+   "transferKB": 251,
+   "jsKB": 159,
+   "requests": 40,
+   "charts": 0
+  },
+  "warm": {
+   "ttfb": 116,
+   "fcp": 304,
+   "lcp": 304,
+   "cls": 0,
+   "load": 365,
+   "idle": 1200,
+   "transferKB": 33,
+   "jsKB": 0,
+   "requests": 40
+  }
+ },
+ {
+  "tag": "scale",
+  "device": "laptop-1366",
+  "throttled": false,
+  "page": "high-priority list",
+  "status": 200,
+  "cold": {
+   "ttfb": 183,
+   "fcp": 528,
+   "lcp": 528,
+   "cls": 0,
+   "load": 423,
+   "idle": 1454,
+   "transferKB": 263,
+   "jsKB": 159,
+   "requests": 47,
+   "charts": 0
+  },
+  "warm": {
+   "ttfb": 117,
+   "fcp": 308,
+   "lcp": 308,
+   "cls": 0,
+   "load": 361,
+   "idle": 1176,
+   "transferKB": 44,
+   "jsKB": 0,
+   "requests": 47
+  }
+ },
+ {
+  "tag": "scale",
+  "device": "laptop-1366",
+  "throttled": false,
+  "page": "calling",
+  "status": 200,
+  "cold": {
+   "ttfb": 316,
+   "fcp": 468,
+   "lcp": 836,
+   "cls": 0,
+   "load": 582,
+   "idle": 1471,
+   "transferKB": 259,
+   "jsKB": 160,
+   "requests": 38,
+   "charts": 0
+  },
+  "warm": {
+   "ttfb": 516,
+   "fcp": 708,
+   "lcp": 708,
+   "cls": 0,
+   "load": 759,
+   "idle": 1502,
+   "transferKB": 39,
+   "jsKB": 0,
+   "requests": 38
+  }
+ },
+ {
+  "tag": "scale",
+  "device": "laptop-1366",
+  "throttled": false,
+  "page": "contacts",
+  "status": 200,
+  "cold": {
+   "ttfb": 216,
+   "fcp": 412,
+   "lcp": 412,
+   "cls": 0,
+   "load": 455,
+   "idle": 1295,
+   "transferKB": 261,
+   "jsKB": 159,
+   "requests": 45,
+   "charts": 0
+  },
+  "warm": {
+   "ttfb": 214,
+   "fcp": 436,
+   "lcp": 436,
+   "cls": 0,
+   "load": 486,
+   "idle": 1305,
+   "transferKB": 44,
+   "jsKB": 0,
+   "requests": 45
+  }
+ },
+ {
+  "tag": "scale",
+  "device": "laptop-1366",
+  "throttled": false,
+  "page": "contact profile",
+  "status": 200,
+  "cold": {
+   "ttfb": 57,
+   "fcp": 264,
+   "lcp": 264,
+   "cls": 0,
+   "load": 320,
+   "idle": 1111,
+   "transferKB": 251,
+   "jsKB": 161,
+   "requests": 35,
+   "charts": 0
+  },
+  "warm": {
+   "ttfb": 66,
+   "fcp": 272,
+   "lcp": 272,
+   "cls": 0,
+   "load": 324,
+   "idle": 1084,
+   "transferKB": 31,
+   "jsKB": 0,
+   "requests": 35
+  }
+ },
+ {
+  "tag": "scale",
+  "device": "laptop-1366",
+  "throttled": false,
+  "page": "report",
+  "status": 200,
+  "cold": {
+   "ttfb": 44,
+   "fcp": 252,
+   "lcp": 252,
+   "cls": 0,
+   "load": 293,
+   "idle": 972,
+   "transferKB": 250,
+   "jsKB": 157,
+   "requests": 31,
+   "charts": 0
+  },
+  "warm": {
+   "ttfb": 52,
+   "fcp": 256,
+   "lcp": 256,
+   "cls": 0,
+   "load": 314,
+   "idle": 996,
+   "transferKB": 34,
+   "jsKB": 0,
+   "requests": 31
+  }
+ },
+ {
+  "tag": "scale",
+  "device": "phone-390",
+  "throttled": true,
+  "page": "overview",
+  "status": 200,
+  "cold": {
+   "ttfb": 4644,
+   "fcp": 5232,
+   "lcp": 5832,
+   "cls": 0,
+   "load": 6678,
+   "idle": 7473,
+   "transferKB": 362,
+   "jsKB": 286,
+   "requests": 17,
+   "charts": 5
+  },
+  "warm": {
+   "ttfb": 4658,
+   "fcp": 4864,
+   "lcp": 5616,
+   "cls": 0,
+   "load": 5588,
+   "idle": 5406,
+   "transferKB": 17,
+   "jsKB": 0,
+   "requests": 17
+  }
+ },
+ {
+  "tag": "scale",
+  "device": "phone-390",
+  "throttled": true,
+  "page": "campaigns",
+  "status": 200,
+  "cold": {
+   "ttfb": 499,
+   "fcp": 1424,
+   "lcp": 1424,
+   "cls": 0,
+   "load": 2181,
+   "idle": 2913,
+   "transferKB": 234,
+   "jsKB": 159,
+   "requests": 15,
+   "charts": 0
+  },
+  "warm": {
+   "ttfb": 699,
+   "fcp": 1088,
+   "lcp": 1580,
+   "cls": 0,
+   "load": 1395,
+   "idle": 2123,
+   "transferKB": 16,
+   "jsKB": 0,
+   "requests": 15
+  }
+ },
+ {
+  "tag": "scale",
+  "device": "phone-390",
+  "throttled": true,
+  "page": "segments",
+  "status": 200,
+  "cold": {
+   "ttfb": 153,
+   "fcp": 980,
+   "lcp": 980,
+   "cls": 0,
+   "load": 1824,
+   "idle": 3026,
+   "transferKB": 237,
+   "jsKB": 159,
+   "requests": 23,
+   "charts": 0
+  },
+  "warm": {
+   "ttfb": 153,
+   "fcp": 596,
+   "lcp": 596,
+   "cls": 0,
+   "load": 885,
+   "idle": 2066,
+   "transferKB": 19,
+   "jsKB": 0,
+   "requests": 23
+  }
+ },
+ {
+  "tag": "scale",
+  "device": "phone-390",
+  "throttled": true,
+  "page": "high-priority list",
+  "status": 200,
+  "cold": {
+   "ttfb": 367,
+   "fcp": 1280,
+   "lcp": 1280,
+   "cls": 0,
+   "load": 2043,
+   "idle": 3634,
+   "transferKB": 248,
+   "jsKB": 159,
+   "requests": 30,
+   "charts": 0
+  },
+  "warm": {
+   "ttfb": 156,
+   "fcp": 624,
+   "lcp": 624,
+   "cls": 0,
+   "load": 963,
+   "idle": 2837,
+   "transferKB": 29,
+   "jsKB": 0,
+   "requests": 30
+  }
+ },
+ {
+  "tag": "scale",
+  "device": "phone-390",
+  "throttled": true,
+  "page": "calling",
+  "status": 200,
+  "cold": {
+   "ttfb": 356,
+   "fcp": 1340,
+   "lcp": 1340,
+   "cls": 0.012,
+   "load": 2287,
+   "idle": 3760,
+   "transferKB": 242,
+   "jsKB": 160,
+   "requests": 17,
+   "charts": 0
+  },
+  "warm": {
+   "ttfb": 322,
+   "fcp": 980,
+   "lcp": 980,
+   "cls": 0,
+   "load": 1337,
+   "idle": 2718,
+   "transferKB": 22,
+   "jsKB": 0,
+   "requests": 17
+  }
+ },
+ {
+  "tag": "scale",
+  "device": "phone-390",
+  "throttled": true,
+  "page": "contacts",
+  "status": 200,
+  "cold": {
+   "ttfb": 209,
+   "fcp": 1168,
+   "lcp": 1168,
+   "cls": 0,
+   "load": 1845,
+   "idle": 3244,
+   "transferKB": 244,
+   "jsKB": 159,
+   "requests": 25,
+   "charts": 0
+  },
+  "warm": {
+   "ttfb": 208,
+   "fcp": 636,
+   "lcp": 636,
+   "cls": 0,
+   "load": 987,
+   "idle": 2439,
+   "transferKB": 26,
+   "jsKB": 0,
+   "requests": 25
+  }
+ },
+ {
+  "tag": "scale",
+  "device": "phone-390",
+  "throttled": true,
+  "page": "contact profile",
+  "status": 200,
+  "cold": {
+   "ttfb": 153,
+   "fcp": 1048,
+   "lcp": 1048,
+   "cls": 0,
+   "load": 1772,
+   "idle": 2972,
+   "transferKB": 240,
+   "jsKB": 161,
+   "requests": 21,
+   "charts": 0
+  },
+  "warm": {
+   "ttfb": 157,
+   "fcp": 640,
+   "lcp": 640,
+   "cls": 0,
+   "load": 960,
+   "idle": 2153,
+   "transferKB": 20,
+   "jsKB": 0,
+   "requests": 21
+  }
+ },
+ {
+  "tag": "scale",
+  "device": "phone-390",
+  "throttled": true,
+  "page": "report",
+  "status": 200,
+  "cold": {
+   "ttfb": 154,
+   "fcp": 1244,
+   "lcp": 1244,
+   "cls": 0,
+   "load": 1865,
+   "idle": 3045,
+   "transferKB": 239,
+   "jsKB": 157,
+   "requests": 17,
+   "charts": 0
+  },
+  "warm": {
+   "ttfb": 154,
+   "fcp": 788,
+   "lcp": 1172,
+   "cls": 0,
+   "load": 1053,
+   "idle": 2207,
+   "transferKB": 23,
+   "jsKB": 0,
+   "requests": 17
+  }
+ }
+]

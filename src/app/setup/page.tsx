@@ -3,6 +3,8 @@ import { AuthLayout } from "@/components/auth-layout";
 import { SetupForm } from "@/components/auth-forms";
 import { userCount } from "@/lib/server/auth";
 
+// Depends on the live user table + session cookie, so it must never be prerendered at build time.
+export const dynamic = "force-dynamic";
 export const metadata = { title: "First-time setup" };
 
 export default async function SetupPage() {
